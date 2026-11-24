@@ -10,3 +10,9 @@
   to = "https://sistema.bulletcreativeagency.com/planificacion/:splat"
   status = 200
   force = true
+
+[[redirects]]
+  from = "/reporte/*"
+  to = "https://sistema.bulletcreativeagency.com/reporte/:splat"
+  status = 200
+  force = true
