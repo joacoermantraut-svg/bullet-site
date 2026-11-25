@@ -16,3 +16,10 @@
   to = "https://sistema.bulletcreativeagency.com/reporte/:splat"
   status = 200
   force = true
+
+# Presentaciones de entrega: las arma el sistema de BULLET (el bot: "pasame la presentación de X").
+# Sin force: la de The Cookie Way hecha a mano (presentaciones/the-cookie-way/) sigue saliendo de esta web.
+[[redirects]]
+  from = "/presentaciones/*"
+  to = "https://sistema.bulletcreativeagency.com/presentaciones/:splat"
+  status = 200
