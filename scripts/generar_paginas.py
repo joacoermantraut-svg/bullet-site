@@ -114,10 +114,14 @@ def main():
 
     # redirecciones permanentes (301) desde las direcciones viejas de Wix y de proyecto.html?p=
     reglas = ['# Generado por scripts/generar_paginas.py — no editar a mano',
-              '/acerca-de          /nosotros.html   301', '/acerca-de/         /nosotros.html   301',
-              '/servicios          /#servicios      301', '/servicios/         /#servicios      301',
-              '/contacto           /#contacto       301', '/contacto/          /#contacto       301',
-              '/portfolio          /portfolio.html  301', '/portfolio/         /portfolio.html  301']
+              '/acerca-de          /nosotros.html   301!', '/acerca-de/         /nosotros.html   301!',
+              '/servicios          /#servicios      301!', '/servicios/         /#servicios      301!',
+              '/contacto           /#contacto       301!', '/contacto/          /#contacto       301!',
+              # con "!" la regla gana a las "pretty URLs" de Netlify: sin eso /portfolio servía la página sin redirigir
+              # y Google la contaba como duplicada de /portfolio.html (aviso de Search Console del 26/11/26)
+              '/portfolio          /portfolio.html  301!', '/portfolio/         /portfolio.html  301!',
+              '/nosotros           /nosotros.html   301!', '/nosotros/          /nosotros.html   301!',
+              '/index.html         /                301!']
     for p in D:
         viejos = {p['slug'], unquote(p['slug']), unicodedata.normalize('NFC', unquote(p['slug'])),
                   quote(unicodedata.normalize('NFC', unquote(p['slug'])))}

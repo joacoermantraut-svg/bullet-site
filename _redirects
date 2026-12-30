@@ -1,12 +1,25 @@
 # Generado por scripts/generar_paginas.py — no editar a mano
-/acerca-de          /nosotros.html   301
-/acerca-de/         /nosotros.html   301
-/servicios          /#servicios      301
-/servicios/         /#servicios      301
-/contacto           /#contacto       301
-/contacto/          /#contacto       301
-/portfolio          /portfolio.html  301
-/portfolio/         /portfolio.html  301
+/acerca-de          /nosotros.html   301!
+/acerca-de/         /nosotros.html   301!
+/servicios          /#servicios      301!
+/servicios/         /#servicios      301!
+/contacto           /#contacto       301!
+/contacto/          /#contacto       301!
+/portfolio          /portfolio.html  301!
+/portfolio/         /portfolio.html  301!
+/nosotros           /nosotros.html   301!
+/nosotros/          /nosotros.html   301!
+/index.html         /                301!
+/portfolio-collections/my-portfolio/aroha  /proyectos/aroha/  301!
+/proyecto.html  p=aroha  /proyectos/aroha/  301!
+/portfolio-collections/my-portfolio/no-sense  /proyectos/no-sense/  301!
+/proyecto.html  p=no-sense  /proyectos/no-sense/  301!
+/portfolio-collections/my-portfolio/de-leon-medina  /proyectos/de-leon-medina/  301!
+/proyecto.html  p=de-leon-medina  /proyectos/de-leon-medina/  301!
+/portfolio-collections/my-portfolio/the-cookie-way  /proyectos/the-cookie-way/  301!
+/proyecto.html  p=the-cookie-way  /proyectos/the-cookie-way/  301!
+/portfolio-collections/my-portfolio/alberto  /proyectos/alberto/  301!
+/proyecto.html  p=alberto  /proyectos/alberto/  301!
 /portfolio-collections/my-portfolio/zumex  /proyectos/zumex/  301!
 /proyecto.html  p=zumex  /proyectos/zumex/  301!
 /portfolio-collections/my-portfolio/lion  /proyectos/lion/  301!
